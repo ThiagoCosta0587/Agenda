@@ -1,0 +1,6 @@
+{
+  "name": "Cadastro de Contatos",
+  "description": "Aplicativo completo para cadastro, busca, edição e gerenciamento de contatos com integração ao Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
